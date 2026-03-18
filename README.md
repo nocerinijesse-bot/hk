@@ -1,34 +1,51 @@
-# Moggd Privacy Policy
+PRIVACY POLICY
 
-## What Information Do We Collect
-We may collect the following personal information: your name, email address, and any other information you provide us.
+Last updated: March 18th 2026
 
-## How Do We Process Your Information
-We process your information to provide and improve our services, communicate with you, and comply with legal obligations.
+We care about your privacy. This privacy policy explains how we collect, use, and share information about you when you use our app, Moggd.
 
-## What Legal Bases Do We Rely On
-We rely on several legal bases to process your information, including consent, contractual necessity, and legitimate interests.
+**What Information Do We Collect**
 
-## When and With Whom Do We Share Your Information
-We may share your information with our service providers, business partners, and as required by law.
+When you use our app, we may collect the following types of information:
 
-## Third-Party Services
-Our services may include links to third-party websites. We are not responsible for their privacy practices.
+1. **Personal Information**: This includes information such as your name, email address, and any other information you provide when you register or use the app.
+2. **Usage Information**: We may collect information about how you use the app, including the features you use, the time you spend in the app, and other analytics data.
+3. **Device Information**: We may collect information about the device you use to access the app, including the device type, operating system, and unique device identifiers.
 
-## Data Retention
-We will retain your information only as long as necessary to fulfill the purposes for which it was collected.
+**How We Use Your Information**
 
-## Data Security
-We take reasonable measures to protect your information from unauthorized access, use, or disclosure.
+We may use the information we collect for various purposes, including:
 
-## Children's Privacy
-We do not knowingly collect personal information from children under the age of 13.
+- To provide and maintain our app
+- To improve, personalize, and expand our app
+- To understand and analyze how you use our app
+- To communicate with you, including sending you updates and other information related to the app
+- To find and prevent fraud or other illegal activities
 
-## Your Privacy Rights
-You have the right to access, correct, or delete your personal information.
+**Disclosure of Your Information**
 
-## Updates to This Policy
-We may update our privacy policy from time to time. We will notify you of any changes.
+We may share your information in the following situations:
 
-## Contact Information
-If you have any questions about this policy, please contact us at privacy@moggd.com.
+- With service providers who perform services on our behalf
+- In response to a subpoena or similar legal process
+- To protect the rights and safety of Moggd, our users, or others
+
+**Security of Your Information**
+
+We take reasonable measures to help protect information about you from loss, theft, misuse, and unauthorized access, disclosure, alteration, and destruction.
+
+**Your Choices**
+
+You can choose not to provide certain information, but this may limit your ability to use the app. Additionally, you can opt-out of receiving marketing communications by following the unsubscribe instructions in those communications.
+
+**Children's Privacy**
+
+Our app is not intended for children under the age of 13. We do not knowingly collect personal information from children under 13. If you become aware that a child has provided us with personal information, please contact us so we can take appropriate action.
+
+**Changes to This Privacy Policy**
+
+We may update this privacy policy from time to time. We will notify you of any changes by posting the new privacy policy on this page.
+
+**Contact Us**
+
+If you have any questions about this privacy policy, please contact us at moggdapp@gmail.com.
