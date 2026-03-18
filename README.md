@@ -1,20 +1,34 @@
-# Privacy Policy
+# Moggd Privacy Policy
 
-Effective Date: 2026-03-18
+## What Information Do We Collect
+We may collect the following personal information: your name, email address, and any other information you provide us.
 
-This Privacy Policy describes how we collect, use, and protect personal information of our users. By using our service, you agree to the collection and use of information in accordance with this policy.
+## How Do We Process Your Information
+We process your information to provide and improve our services, communicate with you, and comply with legal obligations.
 
-## Information Collection
-We may collect personal information that you provide to us directly or indirectly.
+## What Legal Bases Do We Rely On
+We rely on several legal bases to process your information, including consent, contractual necessity, and legitimate interests.
 
-## Use of Information
-The information we collect is used for providing and improving the service.
+## When and With Whom Do We Share Your Information
+We may share your information with our service providers, business partners, and as required by law.
 
-## Security of Information
-We take the security of your data seriously and employ reasonable security measures.
+## Third-Party Services
+Our services may include links to third-party websites. We are not responsible for their privacy practices.
 
-## Changes to This Privacy Policy
-We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy.
+## Data Retention
+We will retain your information only as long as necessary to fulfill the purposes for which it was collected.
 
-## Contact Us
-If you have any questions about this Privacy Policy, please contact us.
+## Data Security
+We take reasonable measures to protect your information from unauthorized access, use, or disclosure.
+
+## Children's Privacy
+We do not knowingly collect personal information from children under the age of 13.
+
+## Your Privacy Rights
+You have the right to access, correct, or delete your personal information.
+
+## Updates to This Policy
+We may update our privacy policy from time to time. We will notify you of any changes.
+
+## Contact Information
+If you have any questions about this policy, please contact us at privacy@moggd.com.
